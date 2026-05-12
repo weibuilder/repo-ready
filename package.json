@@ -1,0 +1,23 @@
+{
+  "name": "repo-ready",
+  "version": "1.0.0",
+  "description": "A local readiness checker for projects before publishing them on GitHub.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "github",
+    "project",
+    "readiness",
+    "checklist"
+  ],
+  "author": "hello-wesley",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

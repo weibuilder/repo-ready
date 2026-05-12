@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RepoReady</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">GitHub publishing readiness</p>
+        <h1>RepoReady</h1>
+        <p class="lede">Scan a local project and get a practical release checklist before you publish it.</p>
+      </section>
+
+      <section class="tool" aria-labelledby="scan-title">
+        <div class="tool-header">
+          <div>
+            <h2 id="scan-title">Project scan</h2>
+            <p>Use an absolute path, or leave it blank to scan RepoReady itself.</p>
+          </div>
+          <button id="scan-self" type="button">Scan this app</button>
+        </div>
+
+        <form id="scan-form" class="scan-form">
+          <label for="project-path">Project path</label>
+          <div class="path-row">
+            <input id="project-path" name="path" placeholder="/Users/apple/Documents/Codex/产品部/repo-ready">
+            <button type="submit">Run scan</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="result" class="result" aria-live="polite"></section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
